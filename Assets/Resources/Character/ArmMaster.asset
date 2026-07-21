@@ -1,0 +1,46 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 123775e6c44081541b4ce8ff8aeda43b, type: 3}
+  m_Name: ArmMaster
+  m_EditorClassIdentifier: 
+  characterName: "\u6B66\u5668\u5927\u5E08"
+  description: "\u8FDB\u5165\u6218\u6597\u65F6\u83B7\u5F97\u7B49\u540C\u4E8E\u94F8\u9020\u6570\u503C\u7684\u5175\u5668\u3002\u90E8\u5206\u5361\u724C\u53EF\u6D88\u8017\u5175\u5668\u89E6\u53D1\u5F3A\u5316\u6548\u679C\u3002"
+  playerPrefab: {fileID: 0}
+  characterMechanic: 1
+  exclusiveStatName: "\u94F8\u9020"
+  exclusiveStatIcon: {fileID: 21300000, guid: 62005498608e4887a75f0710c800297e, type: 3}
+  exclusiveResourceIcon: {fileID: 21300000, guid: a6413af541f443a1b7143067946b7b5a, type: 3}
+  exclusiveStatBaseValue: 20
+  talentDescription: "\u5175\u5668 n\uFF1A\u6253\u51FA\u5361\u724C\u65F6\u82E5\u5F53\u524D\u5175\u5668\u81F3\u5C11\u4E3A
+    n\uFF0C\u5219\u6D88\u8017 n \u70B9\u5175\u5668\u5E76\u89E6\u53D1\u5BF9\u5E94\u5F3A\u5316\u3002"
+  maxHealth: 100
+  healthRegen: 1
+  defense: 5
+  evasion: 5
+  moveSpeed: 0
+  physicalDamage: 10
+  elementalDamage: 10
+  spiritDamage: 0
+  damageBonus: 0
+  flowRate: 0
+  luck: 0
+  experienceGain: 0
+  itemPrice: 0
+  refreshPrice: 0
+  pickupRange: 0
+  enemyDamage: 0
+  enemyHealth: 0
+  enemySpeed: 0
+  enemyCount: 0
+  bossDamageBonus: 0
+  fruitRecovery: 3
+  mimicActivity: 0

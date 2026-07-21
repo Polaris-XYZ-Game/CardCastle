@@ -1,0 +1,48 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d14fa0a8178b4b1ba5d32c9a0e2f5a11, type: 3}
+  m_Name: ArmSword_06_GuardSwordPlus
+  m_EditorClassIdentifier: 
+  cardID: arm_sword_06
+  cardName: "\u62A4\u8EAB\u5251+"
+  cardIcon: {fileID: 21300000, guid: 3f7a2e73f0cf4b6d94f3c7a3e7a9b121, type: 3}
+  rarity: 0
+  cardFamily: 1
+  cardDescription: "\u4F7F\u7528\u5251\u5FEB\u901F\u73AF\u7ED5\u81EA\u8EAB\u65CB\u8F6C\u4E00\u5708\uFF0C\u9020\u6210100%\u7269\u7406\u4F24\u5BB3<br>\u5175\u56681\uFF1A\u589E\u52A0\u51FB\u9000\u6548\u679C"
+  cardLevel: 2
+  upgradedCard: {fileID: 0}
+  autoReleaseDelay: 2
+  targetType: 0
+  isSingleUse: 0
+  baseDamage: 0
+  physicalScaling: 1
+  elementalScaling: 0
+  spiritScaling: 0
+  swordPattern: 2
+  swordPrefab: {fileID: 3014172496285864975, guid: 23d39bd7d4ca15040b1a37634018e15f, type: 3}
+  searchRadius: 25
+  previewDuration: 0.18
+  activeDuration: 0.28
+  range: 2.1
+  width: 0.75
+  arcAngle: 360
+  swordCount: 1
+  orbitRadius: 1.7
+  orbitSpinSpeed: 900
+  hitInterval: 0.1
+  flyingSpeed: 18
+  spiritAttackRange: 18
+  weaponCost: 1
+  weaponPhysicalScalingBonus: 0
+  weaponRangeMultiplier: 1
+  weaponSpinSpeedMultiplier: 1
+  weaponEnablesKnockback: 1

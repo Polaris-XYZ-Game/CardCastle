@@ -1,0 +1,34 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 8a793b08cbd7725439c97ff92b075216, type: 3}
+  m_Name: TestItem
+  m_EditorClassIdentifier: 
+  itemID: 012345
+  itemName: "\u836F\u6C34"
+  description: 
+  icon: {fileID: 0}
+  sourceType: 0
+  requiredCharacterMechanic: 0
+  rarity: 1
+  cost: 30
+  isUnique: 0
+  shopWeight: 1
+  hasPurchaseLimit: 0
+  maxStack: 1
+  statModifiers:
+  - statType: 0
+    modifierType: 0
+    value: 5
+  - statType: 1
+    modifierType: 0
+    value: 5
+  effects: []

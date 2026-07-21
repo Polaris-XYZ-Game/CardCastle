@@ -1,0 +1,48 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d14fa0a8178b4b1ba5d32c9a0e2f5a11, type: 3}
+  m_Name: ArmSword_02_StabSwordPlus
+  m_EditorClassIdentifier: 
+  cardID: arm_sword_02
+  cardName: "\u523A\u5251+"
+  cardIcon: {fileID: 21300000, guid: 3f7a2e73f0cf4b6d94f3c7a3e7a9b121, type: 3}
+  rarity: 0
+  cardFamily: 1
+  cardDescription: "\u5411\u9644\u8FD1\u7684\u654C\u4EBA\u523A\u51FA\u4E00\u628A\u5251\uFF0C\u9020\u6210140%\u7269\u7406\u4F24\u5BB3<br>\u5175\u56682\uFF1A\u989D\u5916\u9020\u621040%\u7269\u7406\u4F24\u5BB3"
+  cardLevel: 2
+  upgradedCard: {fileID: 0}
+  autoReleaseDelay: 2
+  targetType: 3
+  isSingleUse: 0
+  baseDamage: 0
+  physicalScaling: 1.4
+  elementalScaling: 0
+  spiritScaling: 0
+  swordPattern: 0
+  swordPrefab: {fileID: 3014172496285864975, guid: 23d39bd7d4ca15040b1a37634018e15f, type: 3}
+  searchRadius: 25
+  previewDuration: 0.18
+  activeDuration: 0.5
+  range: 8
+  width: 0.8
+  arcAngle: 90
+  swordCount: 1
+  orbitRadius: 1.7
+  orbitSpinSpeed: 240
+  hitInterval: 0.35
+  flyingSpeed: 18
+  spiritAttackRange: 18
+  weaponCost: 2
+  weaponPhysicalScalingBonus: 0.4
+  weaponRangeMultiplier: 1
+  weaponSpinSpeedMultiplier: 1
+  weaponEnablesKnockback: 0
